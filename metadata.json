@@ -1,0 +1,6 @@
+{
+  "name": "AI Todo Agent Builder",
+  "description": "Create and manage intelligent AI agents that automatically organize, prioritize, and generate your todo lists using custom prompts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Agent Creation", "Smart Task Management", "Natural Language Task Generation"]
+}
